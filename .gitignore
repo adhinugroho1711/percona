@@ -1,0 +1,175 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor files and directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.orig
+*.rej
+
+# Log files
+*.log
+logs/
+*.out
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Configuration files with sensitive data
+config.local.*
+secrets/
+*.key
+*.pem
+*.crt
+*.p12
+*.pfx
+
+# PostgreSQL data directories
+data/
+pgdata/
+postgresql_data/
+*.pid
+
+# PMM (Percona Monitoring and Management) data
+pmm-data/
+pmm-logs/
+
+# Vault data
+vault-data/
+vault-logs/
+
+# SSL/TLS certificates
+ssl/
+certs/
+ca/
+
+# Test outputs
+test-results/
+coverage/
+.coverage
+.noseids
+.pytest_cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Shell script temporary files
+*.sh.bak
+scripts/*.log
+
+# Documentation build
+docs/_build/
+site/
+
+# Package files
+*.tar.gz
+*.zip
+*.deb
+*.rpm
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Microbundle cache
+.rpt2_cache/
+.rts2_cache_cjs/
+.rts2_cache_es/
+.rts2_cache_umd/
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn Integrity file
+.yarn-integrity
+
+# dotenv environment variables file
+.env
+.env.test
+
+# parcel-bundler cache (https://parceljs.org/)
+.cache
+.parcel-cache
+
+# next.js build output
+.next
+
+# nuxt.js build output
+.nuxt
+
+# vuepress build output
+.vuepress/dist
+
+# Serverless directories
+.serverless/
+
+# FuseBox cache
+.fusebox/
+
+# DynamoDB Local files
+.dynamodb/
+
+# TernJS port file
+.tern-port
+
+# Stores VSCode versions used for testing VSCode extensions
+.vscode-test
+
+# Application specific
+application.properties.local
+database.properties.local
+monitoring.properties.local
+
+# Cluster configuration files with IPs/hostnames
+cluster_nodes.conf
+node_ips.txt
+host_config.local
+
+# Performance monitoring data
+performance_reports/
+metrics_data/
+
+# Installation logs
+install_*.log
+setup_*.log
+
+# Upgrade files
+upgrade_backup/
+rollback/
