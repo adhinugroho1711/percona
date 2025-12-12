@@ -16,6 +16,9 @@ Thumbs.db
 *.orig
 *.rej
 
+# Microsoft Office temporary lock files
+~$*.docx
+
 # Log files
 *.log
 logs/
